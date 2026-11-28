@@ -1,0 +1,19 @@
+{
+  "name": "roblox-code-samples",
+  "tree": {
+    "$className": "DataModel",
+    "ServerStorage": {
+      "Samples": {
+        "$path": "src"
+      }
+    },
+    "ServerScriptService": {
+      "Examples": {
+        "$path": "examples"
+      },
+      "Tests": {
+        "$path": "tests"
+      }
+    }
+  }
+}
